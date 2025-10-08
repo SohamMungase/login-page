@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flex Assignment</title>
+    <style>
+      body {
+        height: 100vh;
+        width: 100vw;
+        background-color: greenyellow;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .p {
+        height: 60vh;
+        width: 30vw;
+        background-color: antiquewhite;
+        border: 2px solid black;
+        border-radius: 10px;
+        box-shadow: 0 0 10px red;
+        font-weight: bold;
+      }
+
+      #h1 {
+        text-align: center;
+        color: blue;
+      }
+
+      .button {
+        padding: 10px;
+      }
+      input,
+      button {
+        width: 90%;
+        margin-top: 10px;
+        padding: 5px;
+        border: 2px solid black;
+      }
+      .form {
+        display: flex;
+        flex-direction: column;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      #button {
+        background-color: blue;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="p">
+      <div class="a"><h1 id="h1">Login</h1></div>
+
+      <div class="form">
+        <form action="./thankyou.html">
+          <label for="nam" id="nam">Username</label><br />
+          <input
+            type="text"
+            id="nam"
+            name="Username"
+            placeholder="Enter your Username"
+          /><br /><br />
+
+          <label for="pass" id="password">Password</label><br />
+          <input
+            type="text"
+            name="password"
+            id="password"
+            name="password"
+            placeholder="Enter Your Password"
+          />
+          <button id="button">Login</button>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
